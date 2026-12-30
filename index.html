@@ -1,0 +1,227 @@
+
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Momoco Blog</title>
+
+<style>
+/* 網頁基本設定 */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 20px;
+    font-family: Arial, "Microsoft JhengHei", sans-serif;
+    background-color: #f5f5f5;
+    color: #444;
+}
+
+/* 網站標題區 */
+header {
+    background-color: #9dd6c8;
+    padding: 35px 15px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+/* h1 動畫效果 */
+h1 {
+    color: #315f55;
+    font-size: 32px;
+    animation: titleMove 2s ease-in-out infinite alternate;
+}
+
+/* 標題動畫 */
+@keyframes titleMove {
+    from {
+        transform: translateY(0);
+        opacity: 0.6;
+    }
+    to {
+        transform: translateY(-10px);
+        opacity: 1;
+    }
+}
+
+/* 導覽列 */
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    background-color: white;
+    margin: 15px 0;
+    border-radius: 8px;
+}
+
+nav a {
+    color: #444;
+    text-decoration: none;
+    padding: 15px 20px;
+}
+
+nav a:hover {
+    background-color: #9dd6c8;
+    color: white;
+}
+
+/* 兩欄式版面 */
+.row {
+    display: flex;
+    gap: 20px;
+}
+
+/* 左側主要內容 */
+.main {
+    flex: 3;
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/* 右側側邊欄 */
+.sidebar {
+    flex: 1;
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/* 文章區塊 */
+.article {
+    background-color: #edf5f2;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
+
+.article h2 {
+    color: #478d7c;
+}
+
+.article img {
+    width: 100%;
+    max-width: 300px;
+    border-radius: 8px;
+}
+
+/* 側邊欄圖片 */
+.sidebar img {
+    width: 100%;
+    border-radius: 50%;
+}
+
+/* 頁尾 */
+footer {
+    background-color: #9dd6c8;
+    color: #315f55;
+    text-align: center;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 8px;
+}
+
+/* 手機版響應式設計 */
+@media screen and (max-width: 600px) {
+    .row {
+        flex-direction: column;
+    }
+
+    nav {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- 網站標題 -->
+<header>
+    <h1>Travel, Camping, Food</h1>
+    <p>Momoco BLOG</p>
+</header>
+
+<!-- 導覽列 -->
+<nav>
+    <a href="#">📍 旅遊趣</a>
+    <a href="#">🏕️ 露營區</a>
+    <a href="#">🍴 特色美食</a>
+    <a href="#">🏨 愛住宿</a>
+    <a href="#">♥ 愛手作</a>
+    <a href="#">🌸 愛植物</a>
+</nav>
+
+<!-- 兩欄式內容 -->
+<div class="row">
+
+    <!-- 左欄：主要文章 -->
+    <main class="main">
+
+        <div class="article">
+            <h2>🌿 跟我一起卡緊鬥</h2>
+            <p>
+                喜歡旅遊、露營、美食與生活中的小確幸。
+                透過旅行探索不同的地方，記錄每一段美好的回憶。
+            </p>
+            <p>
+                I am happy to deal with trade and private clients alike
+                and I hope you enjoy looking at our website.
+            </p>
+        </div>
+
+        <div class="article">
+            <h2>🏕️ 享受大自然</h2>
+            <p>
+                走進大自然，享受露營的樂趣，
+                感受陽光、微風與美麗的風景。
+            </p>
+            <p>每一次旅行，都是一次新的體驗！</p>
+        </div>
+
+        <div class="article">
+            <h2>🍰 美食分享</h2>
+            <p>
+                發掘各地特色美食，分享生活中的美味時光。
+            </p>
+        </div>
+
+    </main>
+
+    <!-- 右欄：側邊資訊 -->
+    <aside class="sidebar">
+
+        <h2>☕ 關於我</h2>
+
+        <p>
+            I am happy to deal with trade and private
+            clients alike and I hope you enjoy looking
+            at our website.
+        </p>
+
+        <hr>
+
+        <h3>🌷 我的興趣</h3>
+        <p>✈️ 旅行</p>
+        <p>🏕️ 露營</p>
+        <p>🍰 美食</p>
+        <p>🌱 植物</p>
+
+    </aside>
+
+</div>
+
+<footer>
+    <p>© 2026 Momoco BLOG | Travel, Camping, Food</p>
+</footer>
+
+</body>
+</html>
